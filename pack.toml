@@ -1,0 +1,13 @@
+name = "HeketRp"
+author = "ProgFaxnir"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "83180c44a6337bf0fc53a757c11d51a13f29795dc005bd3328af216571484b38"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.21.1"
